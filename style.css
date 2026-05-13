@@ -1,0 +1,307 @@
+body {
+    
+    margin:0;
+    background-color: #F8FAFC;}
+
+/* NAVBAR */
+.CR {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1E3A8A;
+    color: white;}
+
+.logo {
+    border: 2px solid white;
+    border-radius: 10%;
+    padding: 10px;}
+
+.nav a {
+    margin-left: 60px;
+    text-decoration: none;
+    color: white;}
+
+/* bannière */
+.rr {
+    height: 350px;
+    background: url("img/maison-moderne.jpg") center/cover;
+    
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;}
+               .rob{ 
+         font-family: "Roboto", sans-serif;
+          font-optical-sizing: auto;
+         font-weight: weight;
+          font-style: normal;
+         }
+         .mont{
+          font-family: "Montserrat", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: weight;
+         font-style: normal;
+         }
+
+
+.hero {
+    background: rgba(0,0,0,0.4);
+    width: 1217PX;
+    height: 89%;
+    padding: 20px;
+    border-radius: 0px;
+    text-shadow: 2px 2px 4px #000000;}
+
+.hero button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #1E3A8A;
+    color: #F59E0B;
+    border: none;
+    border-radius: 5px;}
+
+.sk{margin-top: 5%;
+    text-align: center;
+    color: #111827;}
+
+/* les titres */
+.sy {
+    text-align: center;
+    margin-top: 60px;}
+
+/* les biens pop*/
+.pop{display: flex;
+    height: 300px;
+    margin-bottom: 0%;
+    justify-content: space-between;}
+.im1{border: solid 2px black;
+    width: 45%;
+    background: url(img/studio.jpg) center/ cover;
+    height: 300px;
+    border-radius: 25% 25% 0% 0%;}
+.im2{border: solid 2px black;
+    width: 45%;
+    background: url(img/apartments.webp) center/ cover;
+    height: 310px;
+    border-radius: 25% 25% 0% 0%;}
+.po{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2%;
+    height: 100px;}
+.im{border: solid 2px black;
+    color: #111827;
+    font-size: larger;
+    width: 45%;
+    background-color: #64748B;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+.ARG{
+    background-color: rgb(248, 240, 240);
+    width: 26%;
+    border-radius: 0%;
+    color: #F59E0B}
+.ARG2{
+    background-color: rgb(248, 240, 240);
+    width: 29%;
+    border-radius: 0%;
+    color: #F59E0B}
+
+
+
+
+
+
+
+/* biens img */
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.carte {
+  background: #ffffff;
+  border: 1px solid #e4ddd5;
+  border-radius: 12px;
+  padding: 8px;}
+
+.carte img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;}
+
+.carte-corps {
+  padding: 10px 4px 4px;}
+
+.carte h2 {
+  font-size: 1rem;
+  color: #1a1714;
+  margin-bottom: 5px;}
+
+.carte p {
+  font-size: 0.85rem;
+  color: #7a736c;
+  line-height: 1.5;}
+.UN{text-decoration: underline;}
+.ARR{font-family: Arial, Helvetica, sans-serif;}
+.prx{color: #F59E0B;
+font-size: large;
+text-shadow: 1px 1px 1px #ffffff;}
+
+
+
+/*services*/
+.services{display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+    margin-top: 5%;}
+.icon{height: 246px;
+    background-color: #64748B;
+    border-radius: 10%;
+    align-items: end;
+    padding: 10px;
+    font-weight: bold;
+    margin-bottom: 5%;
+    font-family: Arial, Helvetica, sans-serif; }
+.ps{
+    font-weight: lighter;
+    color: #111827;}
+.emj{
+    font-size: 50px;}
+
+
+
+
+/*about*/
+.ss{text-align: center;}
+.stat{
+    
+    margin-bottom: 20PX;
+    background-color: #1E3A8A;
+    display: flex;justify-content: space-around;
+    width: 1100PX;
+    margin-left: 75PX;}
+.tic{
+display: flex;}
+.que{
+    color: #F59E0B;
+    text-shadow: 2px 2px 4px #000000;}
+.par{color: #64748B;}
+/* page about*/
+.rec, .rect {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;}
+.card {
+    width: 45%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;}
+
+
+
+
+
+/* Contacts */
+.cont {
+    margin: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;}
+.cont input {
+    width: 80%;
+    margin: 10px;
+    padding: 10px;}
+.cont button {
+    padding: 10px 20px;
+    background-color: #1E3A8A;
+    color: #F59E0B;
+    border: none;}
+/* contact - info */
+.infocont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1E3A8A;
+    margin-bottom: 05%;
+    width: 93,3%;}
+.tt{text-align: center;
+    color: #F59E0B;
+}
+.tact{font-family: Arial, Helvetica, sans-serif;}
+.info {
+    margin-right: 100px;
+    color: white;
+    font-size: larger;}
+.inf{
+    font-size:medium;
+    color: #64748B;}
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+    padding: 25px;}
+.navf a {
+    margin-top: 40px;
+    margin-left: 60px;
+    text-decoration: underline;
+    color: white;}
+.infooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 90px;
+   height: 42px;
+    margin-top: 05%;
+    width: 93,3%;}
+.infoot {
+    margin-right: 10px;
+    color: white;
+    font-size: larger;}
+.infooot{
+    font-size:medium;
+    color: #64748B;}
+.ins{
+    display: flex;
+    text-decoration: none;
+    color: #ccc;
+    text-decoration: underline #ccc;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Tablette : 2 colonnes */
+@media (max-width: 960px) {
+  .galerie {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile : 1 colonne */
+@media (max-width: 540px) {
+  .galerie {
+    grid-template-columns: 1fr;
+  }
+}
